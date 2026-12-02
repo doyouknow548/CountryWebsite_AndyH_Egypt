@@ -6,51 +6,53 @@
     <title>WD Lesson 2.6 Practical</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
-    <style>
-      /* Challenge 6: Using internal styling,  change the color of the web page.*/
-    
-       body{
-        background-color:orange;
-    }
-
-      /* Further challenges are located in style.css  */
-
-      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
-                       Modify the heading in the banner container appropriately to match the topic of the web page.
-                       Modify the image included to match the topic of the web page.
-                       Provide an appropriate paragraph to the main container to match the topic of the web page.
-
-      */
-       
-    </style>
   </head>
+  
   <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
-     <nav>
+    <div class="container" id="center" style="background-color:red ;">
+      <h1 style="font-size:60px;"> Egypt </h1>
+    </div>
+    <!-- Create the navigation bar -->
+     <nav class="container">
       <a href="index.html"> Home </a>
-      <a href="html.html"> HTML </a>
-      <a href="css.html"> CSS </a>
-      <a href="js.html"> JS </a>
+      <a href="history.html"> History </a>
+      <a href="landmark.html"> Landmark </a>
+      <a href="food.html"> Food </a>
      </nav>
 
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-     <div class="banner">
-      <h1>
-        Web Development
-      </h1>
+     <!-- Main content -->
+      <div class="container">
+        <div class="flex">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9CXXvqKio4Rz7j3p-CVNhHabvX_ba56v_vVSlPh4xzg&s" class="bigger">
+        </div>
+        <div class="flex">
+          <p> hotdog </p>
+        </div>
+             
+      </div>
+      
+
+
+
+
+
+
+
+
+
+
+
+     <div class="footer">
+      <p> Andy He </p>
+      <p> Grade 10</p>
+      <p> Period 10</p>
+      <p> Web development</p>
      </div>
 
-    <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-       <img src="webicons.png" style=" width:400px; height:200px;">
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
+    
+     
 
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-        <p>
-          Designing, developing and maintaining websites and web apps. 
-        </p>
-
-    </div>
+    
 
   </body>
 </html>
