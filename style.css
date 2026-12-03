@@ -26,13 +26,25 @@ nav{
 }
 
 .bigger{
-  width:600px;
+  width:950px;
   height:400px;
 
 }
 
 .flex{
   flex:1;
+}
+
+
+.text{
+  text-align:center;
+  font-size:35px;
+
+}
+
+#BG{
+  background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbaGC3stsAuN49SBnvxZTnjjbJuC-Z-h5gzjteh9DbUA&s=10"); 
+  background-size: 1500px 1500px;
 }
 
 
