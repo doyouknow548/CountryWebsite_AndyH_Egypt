@@ -62,9 +62,41 @@ a:hover{
   background-size:cover;
 }
 
+#BG2{
+  background-image:url("https://www.worldhistory.org/uploads/images/12835.png"); 
+  background-size:cover;
+  background-size:contain;
+  border:7px #BA8E23 solid;
+}
+
+#BG3{
+  background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQytDEzIqVseVrcwSFKFtLbphMrKXwWcSOYj5GCUL6-7w&s=10"); 
+  background-size:cover;
+  background-size:contain;
+  border:7px #BA8E23 solid;
+}
+
 *{
   transition:1s;
 }
+
+#pic1{
+  border:10px #BA8E23 solid; 
+  background-color: #BA8E23;
+}
+
+#text2{
+ background-color:#A99075;
+ border:black 7px solid;
+}
+
+#text3{
+  background-color:#F6DCBD;
+  border:black 7px solid;
+
+}
+
+
 
 
 
