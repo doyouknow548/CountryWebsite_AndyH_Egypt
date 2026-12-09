@@ -46,7 +46,7 @@ a:hover{
 }
 
 .flexs{
-  flex:6;
+  flex:2;
 }
 
 
@@ -75,6 +75,20 @@ a:hover{
   background-size:contain;
   border:7px #BA8E23 solid;
 }
+
+ #BG4{
+  background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ1PbUMKSMv8vBvXB7OLY1SvWV-QXEipLSgUIo1ziMtw&s=10");
+  border:7px #BA8E23 solid;
+}
+
+#BG5{
+  background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1T6FQkPxCFUiMuC9POWDZ-9nk-PDW-rWxIiObjq87-g&s=10"); 
+  background-size:cover;
+  border:7px #BA8E23 solid;
+}
+    
+  
+
 
 *{
   transition:1s;
