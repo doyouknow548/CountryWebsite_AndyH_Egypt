@@ -60,12 +60,16 @@ a:hover{
 #BG{
   background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbaGC3stsAuN49SBnvxZTnjjbJuC-Z-h5gzjteh9DbUA&s=10"); 
   background-size:cover;
+  background-size:cover;
+  background-repeat: no-repeat;
 }
 
 #BG2{
   background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB1hjs810pTnzHMi-kgzD6cDZ4gzAcg3l5i-T20ME3nA&s=10"); 
   background-size:cover;
   border:7px #BA8E23 solid;
+  background-size:cover;
+  background-repeat: no-repeat;
 }
 
 #BG3{
@@ -73,24 +77,32 @@ a:hover{
   background-size:cover;
   background-size:contain;
   border:7px #BA8E23 solid;
+  background-size:cover;
+  background-repeat: no-repeat;
 }
 
  #BG4{
   background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Beautiful_nature_along_Nile_River_01.jpg/1280px-Beautiful_nature_along_Nile_River_01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail");
   background-size:cover;
   border:7px #BA8E23 solid;
+  background-size:cover;
+  background-repeat: no-repeat;
 }
 
 #BG5{
   background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1T6FQkPxCFUiMuC9POWDZ-9nk-PDW-rWxIiObjq87-g&s=10"); 
   background-size:cover;
   border:7px #BA8E23 solid;
+  background-size:cover;
+  background-repeat: no-repeat;
 }
 
 #BG6{
   background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9CXXvqKio4Rz7j3p-CVNhHabvX_ba56v_vVSlPh4xzg&s");
   border:4px yellow solid;
   background-size:cover;
+  background-size:cover;
+  background-repeat: no-repeat;
 
 }
 
@@ -98,9 +110,10 @@ a:hover{
   background-image:url("https://www.worldatlas.com/r/w1200/upload/1c/2d/bb/governorates-of-egypt-map.png");
   border:4px yellow solid;
   background-size:cover;
+  background-size:cover;
+  background-repeat: no-repeat;
 
 }
-
 
 
 
@@ -108,6 +121,8 @@ a:hover{
   background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQndLZYiHIJH92aDxmAgBMvNyBhOsXv7v8ddj5mCH2Nt_E0lDgfguzElRU&s=10");
   border:4px yellow solid;
   background-size:cover;
+  background-size:cover;
+  background-repeat: no-repeat;
 
 
 }
@@ -115,19 +130,32 @@ a:hover{
 #BG9{
   background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx7-AXD7Ex3vXA7-K2GUwPno3YyUQI1UsrslWy92e8QA&s=10");
   border:4px yellow solid;
+  background-size:contain;
   background-size:cover;
+  background-repeat: no-repeat;
+}   
+
+#BG10{
+  background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmcNY3INVcd2tgK-3MBlIiWbhXuq93rm43OQuKzohX-Q&s=10");
+  border:4px yellow solid;
+  background-size:contain;
+  background-size:cover;
+  background-repeat: no-repeat;
 }   
   
+
+
+
+p:hover{
+  text-decoration:underline;
+}
 
 
 *{
   transition:1s;
 }
 
-#pic1{
-  border:10px #BA8E23 solid; 
-  background-color: #BA8E23;
-}
+
 
 #text2{
  background-color:#A99075;
