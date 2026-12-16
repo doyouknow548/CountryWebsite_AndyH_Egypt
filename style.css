@@ -5,13 +5,18 @@
   justify-content: center;
   align-items: center;
 }
-a{
+nav a{
   flex:1;
   font-size:20px;
   color:white;
   text-decoration:none;
   border:black 10px solid;
 }
+
+a{
+  color:black;
+}
+
 nav{
   background-color:rgb(143,34,38);
 }
